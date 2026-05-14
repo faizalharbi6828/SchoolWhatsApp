@@ -1,0 +1,31 @@
+<Window x:Class="SchoolWhatsApp.Presentation.Views.LoginView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="SchoolWhatsApp - تسجيل الدخول"
+        Height="600" Width="500"
+        WindowStartupLocation="CenterScreen"
+        FlowDirection="RightToLeft"
+        TextElement.Foreground="{DynamicResource MaterialDesignBody}"
+        Background="{DynamicResource MaterialDesignPaper}"
+        FontFamily="{materialDesign:MaterialDesignFont}">
+    <Grid>
+        <materialDesign:Card Margin="32" Padding="32">
+            <StackPanel>
+                <TextBlock Text="SchoolWhatsApp" FontSize="28" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                <TextBlock Text="نظام إدارة وإرسال رسائل واتساب للمدارس" FontSize="14" Opacity="0.6" HorizontalAlignment="Center" Margin="0,0,0,32"/>
+
+                <TextBox x:Name="UsernameTextBox" materialDesign:HintAssist.Hint="اسم المستخدم" Style="{StaticResource MaterialDesignOutlinedTextBox}" Margin="0,0,0,16"/>
+                <PasswordBox x:Name="PasswordBox" materialDesign:HintAssist.Hint="كلمة المرور" Style="{StaticResource MaterialDesignOutlinedPasswordBox}" Margin="0,0,0,16"/>
+                <TextBox x:Name="LicenseCodeTextBox" materialDesign:HintAssist.Hint="كود التفعيل" Style="{StaticResource MaterialDesignOutlinedTextBox}" Margin="0,0,0,24"/>
+
+                <Button x:Name="LoginButton" Content="تسجيل الدخول" Click="LoginButton_Click" Style="{StaticResource MaterialDesignRaisedButton}" Height="45" FontSize="16"/>
+
+                <TextBlock x:Name="ErrorTextBlock" Text="" Foreground="{StaticResource ErrorBrush}" TextWrapping="Wrap" Margin="0,16,0,0" HorizontalAlignment="Center"/>
+
+                <TextBlock Text="كود التفعيل الافتراضي: 6816828" Opacity="0.5" FontSize="12" HorizontalAlignment="Center" Margin="0,24,0,0"/>
+                <TextBlock Text="اسم المستخدم: admin | كلمة المرور: admin" Opacity="0.5" FontSize="12" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+            </StackPanel>
+        </materialDesign:Card>
+    </Grid>
+</Window>

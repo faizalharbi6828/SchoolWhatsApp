@@ -1,0 +1,43 @@
+<Window x:Class="SchoolWhatsApp.Presentation.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="SchoolWhatsApp"
+        Height="800" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        FlowDirection="RightToLeft"
+        TextElement.Foreground="{DynamicResource MaterialDesignBody}"
+        Background="{DynamicResource MaterialDesignPaper}"
+        FontFamily="{materialDesign:MaterialDesignFont}">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="280"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <materialDesign:Card Grid.Column="0" Margin="8" UniformCornerRadius="12">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel Margin="8">
+                    <TextBlock Text="SchoolWhatsApp" FontSize="20" FontWeight="Bold" Margin="16,16,16,8" HorizontalAlignment="Center"/>
+                    <TextBlock Text="نظام إدارة وإرسال رسائل واتساب" FontSize="12" Opacity="0.6" Margin="16,0,16,16" HorizontalAlignment="Center" TextAlignment="Center"/>
+
+                    <Button Content="📊 لوحة التحكم" Click="DashboardButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="👥 الطلاب" Click="StudentsButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="📚 المراحل والفصول" Click="StagesButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="📝 القوالب" Click="TemplatesButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="⚠️ المخالفات" Click="ViolationsButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="📤 إرسال رسائل" Click="SendButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="📁 الأرشيف" Click="ArchiveButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="📈 التقارير" Click="ReportsButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+                    <Button Content="⚙️ الإعدادات" Click="SettingsButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0"/>
+
+                    <Separator Margin="8,16"/>
+
+                    <Button Content="🚪 خروج" Click="LogoutButton_Click" Style="{StaticResource MaterialDesignFlatButton}" Height="40" HorizontalContentAlignment="Right" Padding="16,0" Foreground="{StaticResource ErrorBrush}"/>
+                </StackPanel>
+            </ScrollViewer>
+        </materialDesign:Card>
+
+        <ContentControl x:Name="MainContent" Grid.Column="1" Margin="8"/>
+    </Grid>
+</Window>
